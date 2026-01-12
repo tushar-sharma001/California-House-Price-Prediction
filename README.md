@@ -136,16 +136,6 @@ These visualizations helped guide feature understanding and model selection.
 
 ---
 
-## 🎯 Use Case
-
-This project is well-suited for:
-
-* **Resume / ATS-aligned machine learning projects**
-* Beginners learning **regression and Random Forests**
-* Understanding **EDA, feature importance, and model
-
----
-
 ## 👤 Author
 
 **Tushar Sharma**
